@@ -4,16 +4,18 @@
 
 Learning from demo code by rewriting, adapting, and experimenting with different patterns to understand how React and Tailwind are structured, how components are built, and how routing works.
 
-## Live Demo
- [View Demo](https://smilecat42.github.io/) 
+## Link
+ [View my base on portfolio](https://smilecat42.github.io/) 
+
+ [View my Pracetic](https://smilecat42.github.io/React-Tailwind-Labs/) 
 
 ## UI Preview
 
-Try to build Light&Dark Mode
+Lab1: Try to build Light&Dark Mode
 
 ![UI Lab1](./React-Lab1/src/assets/reactLab.png)
 
-<br>Try to rout component linked
+<br>Lab2: Try to rout component linked
 
 ![UI Lab2](./React-Lab2/src/assets/reactLab2_2.png)
 
