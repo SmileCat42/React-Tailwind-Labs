@@ -11,11 +11,11 @@ Learning from demo code by rewriting, adapting, and experimenting with different
 
 Try to build Light&Dark Mode
 
-![UI Lab1](./React-Lab1/src/Assets/reactLab.png)
+![UI Lab1](./React-Lab1/src/assets/reactLab.png)
 
 Try to rout component linked
 
-![UI Lab2]([./React-Lab2/src/Assets/reactLab2.png](https://github.com/SmileCat42/React-Tailwind-Labs/blob/main/React-Lab2/src/assets/reactLab2.png))
+![UI Lab2]([./React-Lab2/src/assets/reactLab2.png)
 
 ## Built With
 - React
