@@ -13,9 +13,13 @@ Try to build Light&Dark Mode
 
 ![UI Lab1](./React-Lab1/src/assets/reactLab.png)
 
-Try to rout component linked
+<br>Try to rout component linked
 
 ![UI Lab2](./React-Lab2/src/assets/reactLab2_2.png)
+
+<br>My Base on Portfolio
+
+![UI Lab2](./React-Lab2/src/assets/HP.png)
 
 ## Built With
 - React
