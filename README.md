@@ -15,7 +15,7 @@ Try to build Light&Dark Mode
 
 Try to rout component linked
 
-![UI Lab2](./React-Lab2/src/Assets/reactLab2.png)
+![UI Lab2]([./React-Lab2/src/Assets/reactLab2.png](https://github.com/SmileCat42/React-Tailwind-Labs/blob/main/React-Lab2/src/assets/reactLab2.png))
 
 ## Built With
 - React
